@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Physics vs global intensity augmentation for cine cardiac MRI segmentation"
+authors:
+  - family-names: Umakha
+    given-names: Mark
+    affiliation: University of Benin
+  - family-names: Osahon
+    affiliation: University of Benin
+  - family-names: Okungbowa
+    affiliation: University of Benin
+  - family-names: Orosun
+    given-names: Muyiwa
+    affiliation: Fukushima University
+  - family-names: Ochommadu
+    given-names: Kelechi
+    affiliation: Michael Okpara University of Agriculture, Umudike
+date-released: 2026-12-27
+license: MIT

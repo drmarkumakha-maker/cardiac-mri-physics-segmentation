@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.npz
+*.pt
+*.tar
+*.tar.gz*
+*.mat
+work/
+data/
+.ipynb_checkpoints/
